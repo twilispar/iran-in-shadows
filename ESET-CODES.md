@@ -1,4 +1,19 @@
 ## ESET Trial Accounts
+### Generated On: Wednesday, 16 December 2026, 08:52
+
+> [!IMPORTANT]
+> **POLICY CHANGE: ESET has discontinued free trial VPN codes.**
+> This generator now only creates ESET HOME accounts.
+> No VPN codes will be provided.
+
+> [!NOTE]
+> Triggered by: **schedule**
+> Account licenses are valid for ~30 days.
+
+<br/>
+Everything you need to know about ESET. [^1]
+<hr><br/>
+
 ### Generated On: Tuesday, 15 December 2026, 12:36
 
 > [!IMPORTANT]
@@ -3963,6 +3978,7 @@ Password: 9U#$O53^%tjtJ4=7{RF
 Everything you need to know about ESET. [^1]
 Credits [^2]
 
+<br/>
 <br/>
 <br/>
 <br/>
